@@ -13,24 +13,12 @@ export const markdownTransition = Temporal.PlainDate.from({
 export const meetings: MeetingSchedule = {
     year: "Fall 2026",
     list: [
-        generateMeetingSchedule("Next House", "2026-09-17 19:30", "docusaurus"),
-        generateMeetingSchedule(
-            "Simmons Hall",
-            "2026-10-01 19:30",
-            "docusaurus",
-        ),
-        generateMeetingSchedule("New House", "2026-10-15 19:30", "docusaurus"),
-        generateMeetingSchedule(
-            "Random Hall",
-            "2026-10-29 19:30",
-            "docusaurus",
-        ),
-        generateMeetingSchedule(
-            "Burton-Conner House",
-            "2026-11-12 19:30",
-            "docusaurus",
-        ),
-        generateMeetingSchedule("New Vassar", "2026-12-03 19:30", "docusaurus"),
+        generateMeetingSchedule("Next House", "2026-09-17 19:30"),
+        generateMeetingSchedule("Simmons Hall", "2026-10-01 19:30"),
+        generateMeetingSchedule("New House", "2026-10-15 19:30"),
+        generateMeetingSchedule("Random Hall", "2026-10-29 19:30"),
+        generateMeetingSchedule("Burton-Conner House", "2026-11-12 19:30"),
+        generateMeetingSchedule("New Vassar", "2026-12-03 19:30", false),
     ],
 };
 
