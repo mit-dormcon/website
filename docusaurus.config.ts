@@ -203,6 +203,10 @@ const config: Config = {
             theme: prismThemes.github,
             darkTheme: prismThemes.dracula,
         },
+        api: {
+            layout: "modern",
+            sidebarMethodBadges: true,
+        },
     } satisfies Preset.ThemeConfig,
     presets: [
         [
